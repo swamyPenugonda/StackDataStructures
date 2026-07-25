@@ -1,0 +1,14 @@
+D:\Sample Programs\dotnet\StackDataStructures\StackDataStructures\bin\Debug\net10.0\StackDataStructures.exe
+D:\Sample Programs\dotnet\StackDataStructures\StackDataStructures\bin\Debug\net10.0\StackDataStructures.deps.json
+D:\Sample Programs\dotnet\StackDataStructures\StackDataStructures\bin\Debug\net10.0\StackDataStructures.runtimeconfig.json
+D:\Sample Programs\dotnet\StackDataStructures\StackDataStructures\bin\Debug\net10.0\StackDataStructures.dll
+D:\Sample Programs\dotnet\StackDataStructures\StackDataStructures\bin\Debug\net10.0\StackDataStructures.pdb
+D:\Sample Programs\dotnet\StackDataStructures\StackDataStructures\obj\Debug\net10.0\StackDataStructures.GeneratedMSBuildEditorConfig.editorconfig
+D:\Sample Programs\dotnet\StackDataStructures\StackDataStructures\obj\Debug\net10.0\StackDataStructures.AssemblyInfoInputs.cache
+D:\Sample Programs\dotnet\StackDataStructures\StackDataStructures\obj\Debug\net10.0\StackDataStructures.AssemblyInfo.cs
+D:\Sample Programs\dotnet\StackDataStructures\StackDataStructures\obj\Debug\net10.0\StackDataStructures.csproj.CoreCompileInputs.cache
+D:\Sample Programs\dotnet\StackDataStructures\StackDataStructures\obj\Debug\net10.0\StackDataStructures.dll
+D:\Sample Programs\dotnet\StackDataStructures\StackDataStructures\obj\Debug\net10.0\refint\StackDataStructures.dll
+D:\Sample Programs\dotnet\StackDataStructures\StackDataStructures\obj\Debug\net10.0\StackDataStructures.pdb
+D:\Sample Programs\dotnet\StackDataStructures\StackDataStructures\obj\Debug\net10.0\StackDataStructures.genruntimeconfig.cache
+D:\Sample Programs\dotnet\StackDataStructures\StackDataStructures\obj\Debug\net10.0\ref\StackDataStructures.dll
