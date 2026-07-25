@@ -1,4 +1,4 @@
-﻿int[] arr = { 1, 3, 2, 4 };
+﻿int[] arr = { 1, 3, 2, 4, 5 };
 int[] result = new int[arr.Length];
 Stack<int> stack = new Stack<int>();
 
